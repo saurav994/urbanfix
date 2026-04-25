@@ -1,6 +1,9 @@
 # Smart City Complaint System - Complete Implementation Roadmap
 **Advanced AI, Analytics, and UX Enhancement Plan**
 
+## Important Migration Note
+This project is now running on **MongoDB** in production/local runtime. Some legacy roadmap snippets below may still mention MySQL and should be treated as historical reference only.
+
 ---
 
 ## TABLE OF CONTENTS
@@ -3340,3 +3343,4 @@ CREATE TABLE user_notification_preferences (...)
 3. Create detailed tickets for each sub-task
 4. Begin Phase 1 implementation (AI features)
 5. Establish CI/CD pipeline for safe deployments
+
