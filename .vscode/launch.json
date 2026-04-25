@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SmartCity Backend",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\backend\\app.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}\\.venv310\\Scripts\\python.exe"
+    }
+  ]
+}

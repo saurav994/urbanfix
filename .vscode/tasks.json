@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SmartCity: Backend",
+      "type": "shell",
+      "command": "${workspaceFolder}\\.venv310\\Scripts\\python.exe",
+      "args": [
+        "${workspaceFolder}\\backend\\app.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "SmartCity: Frontend",
+      "type": "shell",
+      "command": "py",
+      "args": [
+        "-3.10",
+        "-m",
+        "http.server",
+        "8000"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\frontend"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
